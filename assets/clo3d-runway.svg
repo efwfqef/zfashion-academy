@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="runway" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3E0F21"/>
+      <stop offset="0.55" stop-color="#6E1734"/>
+      <stop offset="1" stop-color="#191124"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="290" y1="150" x2="510" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7B86B"/>
+      <stop offset="1" stop-color="#B97B2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#runway)"/>
+  <circle cx="400" cy="270" r="210" fill="#F4CC83" fill-opacity="0.14"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#F4CC83" stroke-opacity="0.45"/>
+  <g stroke="#F4CC83" stroke-opacity="0.4" stroke-width="1.2">
+    <ellipse cx="400" cy="524" rx="164" ry="22"/>
+    <ellipse cx="400" cy="524" rx="108" ry="13"/>
+    <line x1="400" y1="68" x2="400" y2="524" stroke-dasharray="4 4"/>
+  </g>
+  <circle cx="400" cy="112" r="24" stroke="#FFFDF9" stroke-width="1.8"/>
+  <path d="M374 148L318 172L284 328L322 336L342 232L326 472H474L458 232L478 336L516 328L482 172L426 148Z" fill="url(#coat)" stroke="#FFFDF9" stroke-width="1.6"/>
+  <path d="M374 148L400 242L356 218L374 148Z" fill="#FFFDF9"/>
+  <path d="M426 148L400 242L444 218L426 148Z" fill="#FFFDF9"/>
+  <rect x="336" y="276" width="128" height="18" fill="#0F4C43" stroke="#F4CC83" stroke-width="1.4"/>
+  <g stroke="#FFFDF9" stroke-width="1.4" stroke-opacity="0.8">
+    <path d="M342 232C374 246 426 246 458 232"/>
+    <path d="M332 344C376 356 424 356 468 344"/>
+    <path d="M328 412C376 422 424 422 472 412"/>
+    <path d="M330 448L344 438L358 448L372 438L386 448L400 438L414 448L428 438L442 448L456 438L470 448" stroke="#0F4C43" stroke-width="2.2"/>
+  </g>
+  <text x="58" y="544" fill="#F4CC83" font-family="Georgia, serif" font-size="14" letter-spacing="3">CLO3D · COUTURE</text>
+  <text x="564" y="544" fill="#FFFDF9" fill-opacity="0.82" font-family="sans-serif" font-size="11" letter-spacing="2">BISHKEK · ATELIER</text>
+</svg>

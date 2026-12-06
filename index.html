@@ -1,0 +1,1863 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Z Fashion Academy — Академия моды и дизайна Замиры Молдошевой | Бишкек</title>
+  <meta name="description" content="Академия моды и дизайна Замиры Молдошевой (@zfashion_academy) в Бишкеке. Курсы дизайна одежды, конструирования, технологии пошива, САПР Grafis и Clo3D. 20 лет опыта и 10 000+ выпускников.">
+  <meta property="og:title" content="Z Fashion Academy — Академия Замиры Молдошевой">
+  <meta property="og:description" content="Дизайнер · Конструирование · Технолог · Grafis · Clo3D. 20 лет опыта, 10 000+ выпускников. Запись в WhatsApp +996 700 220 440.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+:root {
+  --bg: #fdfaf5;
+  --bg-alt: #f5ede3;
+  --surface: #ffffff;
+  --ink: #16141a;
+  --muted: #554f5b;
+  --emerald: #0f4c43;
+  --emerald-dark: #0a352f;
+  --burgundy: #8c1d40;
+  --terracotta: #c8553d;
+  --cobalt: #234978;
+  --accent: #c9923b;
+  --accent-deep: #9c6a1f;
+  --line: rgba(22, 20, 26, 0.11);
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --radius: 6px;
+  --max-w: 1180px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--emerald);
+  color: var(--surface);
+  padding: 10px 16px;
+  z-index: 100;
+}
+.skip-link:focus {
+  left: 16px;
+  top: 16px;
+}
+
+.container {
+  width: min(var(--max-w), calc(100% - 40px));
+  margin-inline: auto;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(253, 250, 245, 0.94);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 74px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-emblem {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 4px 14px rgba(22, 20, 26, 0.16);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.15;
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.32rem;
+  letter-spacing: 0.08em;
+  color: var(--ink);
+}
+
+.brand-star {
+  color: #b81d3a;
+  font-size: 0.72rem;
+  vertical-align: super;
+  margin-inline: 1px 2px;
+}
+
+.footer-logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand-sub {
+  font-size: 0.72rem;
+  color: var(--muted);
+  letter-spacing: 0.03em;
+}
+
+.nav-desktop {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.nav-desktop a {
+  position: relative;
+  padding-block: 4px;
+  color: var(--muted);
+  transition: color 0.2s ease;
+}
+
+.nav-desktop a:hover,
+.nav-desktop a:focus-visible {
+  color: var(--burgundy);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.lang-switch {
+  display: inline-flex;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--surface);
+}
+
+.lang-btn {
+  border: 0;
+  background: transparent;
+  padding: 6px 10px;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.lang-btn.is-active {
+  background: var(--emerald);
+  color: var(--surface);
+}
+
+.menu-toggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 6px;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  cursor: pointer;
+  padding: 0 9px;
+}
+
+.menu-toggle span {
+  display: block;
+  height: 1.5px;
+  width: 100%;
+  background: var(--ink);
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 20px 24px;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.mobile-nav[hidden] {
+  display: none;
+}
+
+.mobile-nav a {
+  font-weight: 600;
+  padding-block: 4px;
+}
+
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 24px;
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 0.92rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+}
+
+.btn-sm {
+  padding: 9px 16px;
+  font-size: 0.84rem;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--burgundy) 0%, #6d1431 100%);
+  color: var(--surface);
+  border-color: var(--burgundy);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background: linear-gradient(135deg, #a1224a 0%, var(--burgundy) 100%);
+  transform: translateY(-1px);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--emerald-dark);
+  border-color: rgba(15, 76, 67, 0.32);
+}
+
+.btn-outline:hover,
+.btn-outline:focus-visible {
+  border-color: var(--emerald);
+  background: rgba(15, 76, 67, 0.06);
+}
+
+.btn-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--burgundy);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  text-align: left;
+  transition: color 0.2s ease;
+}
+
+.btn-link:hover,
+.btn-link:focus-visible {
+  color: var(--emerald);
+}
+
+/* Typography helpers */
+.eyebrow {
+  margin: 0 0 12px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--burgundy);
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: clamp(2.5rem, 4.8vw, 4.3rem);
+  margin-bottom: 20px;
+}
+
+h1 em {
+  font-style: italic;
+  color: var(--burgundy);
+}
+
+h2 {
+  font-size: clamp(2rem, 3.4vw, 3rem);
+  margin-bottom: 16px;
+}
+
+h3 {
+  font-size: 1.55rem;
+  line-height: 1.2;
+}
+
+.body-muted {
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+/* Hero */
+.hero {
+  padding: 64px 0 56px;
+  background:
+    radial-gradient(circle at 85% 15%, rgba(201, 146, 59, 0.16), transparent 45%),
+    radial-gradient(circle at 10% 80%, rgba(140, 29, 64, 0.08), transparent 40%),
+    var(--bg);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.hero-lead {
+  font-size: 1.06rem;
+  color: var(--muted);
+  max-width: 56ch;
+  margin: 0 0 28px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.hero-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.meta-link {
+  border-bottom: 1px solid rgba(15, 76, 67, 0.35);
+  color: var(--emerald-dark);
+  font-weight: 600;
+  padding-bottom: 2px;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.meta-link:hover {
+  color: var(--burgundy);
+  border-color: var(--burgundy);
+}
+
+.editorial-frame {
+  margin: 0;
+  background: var(--surface);
+  padding: 12px;
+  border: 1px solid rgba(201, 146, 59, 0.35);
+  border-radius: var(--radius);
+  box-shadow: 0 18px 44px rgba(15, 76, 67, 0.08);
+}
+
+.editorial-frame img,
+.editorial-frame svg {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+.hero-media .editorial-frame img,
+.hero-media .editorial-frame svg {
+  aspect-ratio: 16 / 11;
+}
+
+.editorial-frame figcaption {
+  padding-top: 12px;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+/* Stats strip */
+.stats-strip {
+  background: linear-gradient(120deg, var(--emerald-dark) 0%, var(--emerald) 65%, #165e53 100%);
+  color: var(--surface);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.stat-item {
+  padding: 28px 20px;
+  border-right: 1px solid rgba(255, 255, 255, 0.14);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.stat-item:last-child {
+  border-right: 0;
+}
+
+.stat-num {
+  font-family: var(--font-serif);
+  font-size: 2.05rem;
+  font-weight: 600;
+  line-height: 1.1;
+  color: #f4cc83;
+}
+
+.stat-label {
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.84);
+}
+
+/* Sections */
+.section {
+  padding: 84px 0;
+}
+
+.section-tinted {
+  background:
+    radial-gradient(circle at 90% 20%, rgba(15, 76, 67, 0.06), transparent 45%),
+    var(--bg-alt);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter-btn {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--muted);
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-family: var(--font-sans);
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.filter-btn.is-active,
+.filter-btn:hover {
+  background: var(--emerald);
+  color: var(--surface);
+  border-color: var(--emerald);
+}
+
+/* Programs */
+.programs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.program-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-top: 4px solid var(--accent);
+  border-radius: var(--radius);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.program-card:nth-child(1) { border-top-color: var(--burgundy); }
+.program-card:nth-child(2) { border-top-color: var(--emerald); }
+.program-card:nth-child(3) { border-top-color: var(--terracotta); }
+.program-card:nth-child(4) { border-top-color: var(--cobalt); }
+.program-card:nth-child(5) { border-top-color: var(--accent); }
+
+.program-card:hover {
+  box-shadow: 0 14px 32px rgba(22, 20, 26, 0.08);
+  transform: translateY(-3px);
+}
+
+.program-card.is-hidden {
+  display: none;
+}
+
+.program-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.program-index {
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  color: var(--burgundy);
+  font-weight: 600;
+}
+
+.program-tag {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(15, 76, 67, 0.08);
+  color: var(--emerald-dark);
+}
+
+.program-card:nth-child(1) .program-tag {
+  background: rgba(140, 29, 64, 0.1);
+  color: var(--burgundy);
+}
+.program-card:nth-child(3) .program-tag {
+  background: rgba(200, 85, 61, 0.12);
+  color: #9b3722;
+}
+.program-card:nth-child(4) .program-tag {
+  background: rgba(35, 73, 120, 0.11);
+  color: var(--cobalt);
+}
+.program-card:nth-child(5) .program-tag {
+  background: rgba(201, 146, 59, 0.16);
+  color: var(--accent-deep);
+}
+
+.program-card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+.program-points {
+  margin: 4px 0 8px;
+  padding-left: 18px;
+  color: var(--ink);
+  font-size: 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-grow: 1;
+}
+
+/* Split layout */
+.split-layout,
+.founder-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 52px;
+  align-items: center;
+}
+
+.pillars {
+  display: grid;
+  gap: 18px;
+  margin-top: 24px;
+}
+
+.pillar {
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.pillar h3 {
+  font-size: 1.3rem;
+  margin-bottom: 6px;
+  color: var(--emerald-dark);
+}
+
+.pillar p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.94rem;
+}
+
+/* Founder */
+.founder-role {
+  font-weight: 700;
+  color: var(--burgundy);
+  margin: 0 0 18px;
+}
+
+.founder-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+/* FAQ */
+.faq-wrap {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.accordion {
+  border-top: 1px solid var(--line);
+}
+
+.acc-item {
+  border-bottom: 1px solid var(--line);
+}
+
+.acc-trigger {
+  width: 100%;
+  background: transparent;
+  border: 0;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.acc-icon {
+  font-size: 1.3rem;
+  font-weight: 400;
+  color: var(--burgundy);
+  transition: transform 0.2s ease;
+}
+
+.acc-trigger[aria-expanded="true"] .acc-icon {
+  transform: rotate(45deg);
+}
+
+.acc-panel {
+  padding-bottom: 20px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.acc-panel p {
+  margin: 0;
+}
+
+/* Enroll */
+.enroll-grid {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.contact-cards {
+  display: grid;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--emerald);
+  border-radius: var(--radius);
+  transition: border-color 0.2s ease, transform 0.15s ease;
+}
+
+.contact-card:nth-child(2) {
+  border-left-color: var(--burgundy);
+}
+
+.contact-card:nth-child(3) {
+  border-left-color: var(--accent);
+}
+
+a.contact-card:hover {
+  border-color: var(--emerald);
+  transform: translateX(2px);
+}
+
+.contact-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--burgundy);
+}
+
+.contact-card strong {
+  font-size: 1.08rem;
+}
+
+.contact-note {
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.enroll-form {
+  background: var(--surface);
+  border: 1px solid rgba(15, 76, 67, 0.2);
+  border-top: 4px solid var(--emerald);
+  border-radius: var(--radius);
+  padding: 32px;
+  display: grid;
+  gap: 18px;
+  box-shadow: 0 18px 40px rgba(15, 76, 67, 0.06);
+}
+
+.form-row {
+  display: grid;
+  gap: 6px;
+}
+
+.form-row label {
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: 2px solid var(--emerald);
+  outline-offset: 1px;
+}
+
+.message-preview {
+  padding: 14px 16px;
+  background: rgba(15, 76, 67, 0.06);
+  border-left: 3px solid var(--emerald);
+  font-size: 0.88rem;
+}
+
+.preview-label {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--emerald-dark);
+  margin-bottom: 4px;
+}
+
+.message-preview p {
+  margin: 0;
+  color: var(--ink);
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.form-feedback {
+  margin: 0;
+  min-height: 1.2em;
+  font-size: 0.85rem;
+  color: var(--emerald-dark);
+  font-weight: 600;
+}
+
+/* Footer */
+.site-footer {
+  border-top: 3px solid var(--accent);
+  padding: 34px 0;
+  background: var(--emerald-dark);
+  color: var(--surface);
+}
+
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-brand strong {
+  font-family: var(--font-serif);
+  letter-spacing: 0.14em;
+  font-size: 1.18rem;
+  color: #f4cc83;
+}
+
+.footer-brand span {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.footer-links a:hover {
+  color: #f4cc83;
+}
+
+@media (max-width: 980px) {
+  .hero-grid,
+  .split-layout,
+  .founder-layout,
+  .faq-wrap,
+  .enroll-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .programs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .stat-item:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .stat-item {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-desktop,
+  .header-cta {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: inline-flex;
+  }
+
+  .hero {
+    padding: 40px 0 36px;
+  }
+
+  .section {
+    padding: 56px 0;
+  }
+
+  .programs-grid,
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-item {
+    border-right: 0;
+  }
+
+  .enroll-form {
+    padding: 22px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Z Fashion — Zamira Moldosheva">
+        <svg class="brand-emblem" viewBox="0 0 240 240" fill="none" role="img" aria-label="Z Fashion Zamira Moldosheva Logo">
+  <circle cx="120" cy="120" r="116" fill="#09090B" stroke="#C9923B" stroke-opacity="0.5" stroke-width="2.5"/>
+  <g transform="translate(120 122)" text-anchor="middle">
+    <text x="-58" y="4" fill="#FFFFFF" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Z</text>
+    <g transform="translate(-40 -17)" fill="#B81D3A">
+      <circle cx="0" cy="-4" r="2.4"/>
+      <circle cx="3.8" cy="-1.2" r="2.4"/>
+      <circle cx="2.3" cy="3.2" r="2.4"/>
+      <circle cx="-2.3" cy="3.2" r="2.4"/>
+      <circle cx="-3.8" cy="-1.2" r="2.4"/>
+      <circle cx="0" cy="0" r="2" fill="#E12D4E"/>
+    </g>
+    <text x="19" y="4" fill="#FFFFFF" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="0.5">FASHION</text>
+    <text x="0" y="21" fill="#D4D0C8" font-family="'Manrope', Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="2.3">ZAMIRA MOLDOSHEVA</text>
+  </g>
+</svg>
+        <span class="brand-text">
+          <span class="brand-title">Z<span class="brand-star" aria-hidden="true">✿</span>FASHION</span>
+          <span class="brand-sub" data-i18n="brandSub">ZAMIRA MOLDOSHEVA · Академия моды</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Основная навигация">
+        <a href="#programs" data-i18n="navPrograms">Направления</a>
+        <a href="#academy" data-i18n="navAcademy">Об академии</a>
+        <a href="#founder" data-i18n="navFounder">Основатель</a>
+        <a href="#faq" data-i18n="navFaq">Вопросы</a>
+        <a href="#enroll" data-i18n="navEnroll">Запись</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Выбор языка">
+          <button type="button" class="lang-btn is-active" data-lang="ru" aria-pressed="true">RU</button>
+          <button type="button" class="lang-btn" data-lang="kg" aria-pressed="false">KG</button>
+        </div>
+        <a class="btn btn-primary btn-sm header-cta" href="https://wa.me/996700220440" target="_blank" rel="noopener noreferrer" data-i18n="navWhatsapp">
+          WhatsApp
+        </a>
+        <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#programs" data-i18n="navPrograms">Направления</a>
+      <a href="#academy" data-i18n="navAcademy">Об академии</a>
+      <a href="#founder" data-i18n="navFounder">Основатель</a>
+      <a href="#faq" data-i18n="navFaq">Вопросы</a>
+      <a href="#enroll" data-i18n="navEnroll">Запись</a>
+      <a class="btn btn-primary" href="https://wa.me/996700220440" target="_blank" rel="noopener noreferrer" data-i18n="heroWhatsapp">Написать в WhatsApp</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Бишкек · Кыргызстан · @zfashion_academy</p>
+          <h1 data-i18n="heroTitle">Академия моды и дизайна <em>Замиры Молдошевой</em></h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Профессиональное обучение ключевым профессиям fashion-индустрии: от идеи, конструирования и технологии пошива до цифровых лекал в Grafis и 3D-примерки в Clo3D.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#programs" data-i18n="heroCtaPrimary">Выбрать направление</a>
+            <a class="btn btn-outline" href="#enroll" data-i18n="heroCtaSecondary">Записаться на консультацию</a>
+          </div>
+          <div class="hero-meta">
+            <a href="https://www.instagram.com/zfashion_academy/" target="_blank" rel="noopener noreferrer" class="meta-link">
+              Instagram: @zfashion_academy · 25.2K+
+            </a>
+            <span class="meta-sep" aria-hidden="true">/</span>
+            <a href="https://wa.me/996700220440" target="_blank" rel="noopener noreferrer" class="meta-link">
+              WhatsApp: +996 700 220 440
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="editorial-frame">
+            <svg class="editorial-svg" aria-label="Ателье и учебная студия Z Fashion Academy" viewBox="0 0 960 660" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F4C43"/>
+      <stop offset="0.55" stop-color="#175D52"/>
+      <stop offset="1" stop-color="#0A352F"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="390" y1="140" x2="580" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F1E4CF"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="400" y1="160" x2="580" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B1254E"/>
+      <stop offset="1" stop-color="#761433"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="660" fill="url(#bg)"/>
+  <circle cx="770" cy="140" r="190" fill="#C9923B" fill-opacity="0.16"/>
+  <circle cx="170" cy="540" r="210" fill="#8C1D40" fill-opacity="0.22"/>
+  <rect x="28" y="28" width="904" height="604" stroke="#F4CC83" stroke-opacity="0.35" stroke-width="1.2"/>
+  <g stroke="#F4CC83" stroke-opacity="0.16" stroke-width="1">
+    <line x1="120" y1="60" x2="120" y2="600"/>
+    <line x1="240" y1="60" x2="240" y2="600"/>
+    <line x1="720" y1="60" x2="720" y2="600"/>
+    <line x1="840" y1="60" x2="840" y2="600"/>
+    <line x1="60" y1="180" x2="900" y2="180"/>
+    <line x1="60" y1="330" x2="900" y2="330"/>
+    <line x1="60" y1="480" x2="900" y2="480"/>
+  </g>
+  <!-- Moodboards & Color Swatches -->
+  <g>
+    <rect x="88" y="106" width="144" height="184" rx="4" fill="#FFFDF9" stroke="#F4CC83" stroke-width="1.5"/>
+    <rect x="104" y="124" width="112" height="114" fill="#F5E5CF"/>
+    <path d="M160 140C173 166 184 198 188 228M160 140C147 166 136 198 132 228M146 170H174" stroke="#8C1D40" stroke-width="1.8"/>
+    <rect x="104" y="250" width="32" height="20" fill="#8C1D40"/>
+    <rect x="142" y="250" width="32" height="20" fill="#0F4C43"/>
+    <rect x="180" y="250" width="36" height="20" fill="#C9923B"/>
+
+    <rect x="146" y="330" width="152" height="194" rx="4" fill="#8C1D40" stroke="#F4CC83" stroke-opacity="0.7" stroke-width="1.4"/>
+    <path d="M182 390C206 358 242 358 264 390L250 488H196L182 390Z" stroke="#F4CC83" stroke-width="2"/>
+    <circle cx="223" cy="364" r="11" stroke="#FFFDF9" stroke-width="1.4"/>
+  </g>
+  <!-- Center Dress Form with Rich Crimson & Gold Silk Drape -->
+  <g>
+    <line x1="480" y1="535" x2="480" y2="612" stroke="#F4CC83" stroke-width="3.5"/>
+    <ellipse cx="480" cy="614" rx="58" ry="8" fill="#061D19" fill-opacity="0.5"/>
+    <rect x="466" y="108" width="28" height="32" rx="4" fill="#F4CC83" stroke="#16141A" stroke-width="1.4"/>
+    <circle cx="480" cy="94" r="12" fill="#C8553D" stroke="#F4CC83" stroke-width="1.6"/>
+    <path d="M466 138C430 146 392 162 384 198C378 228 408 278 416 322C422 352 404 422 396 528H564C556 422 538 352 544 322C552 278 582 228 576 198C568 162 530 146 494 138Z" fill="url(#silk)" stroke="#16141A" stroke-width="1.6"/>
+    <line x1="480" y1="138" x2="480" y2="528" stroke="#8C1D40" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+    <path d="M416 320C445 332 515 332 544 320" stroke="#C9923B" stroke-width="2.2"/>
+    <path d="M548 158C512 204 468 258 404 316L412 370C480 326 538 272 574 206Z" fill="url(#crimson)" stroke="#F4CC83" stroke-width="1.4"/>
+    <path d="M404 316C456 364 504 432 528 532H568C554 428 532 356 492 296" fill="#C9923B" fill-opacity="0.72"/>
+    <circle cx="546" cy="176" r="4" fill="#F4CC83"/>
+    <circle cx="516" cy="214" r="4" fill="#F4CC83"/>
+    <circle cx="432" cy="306" r="4" fill="#F4CC83"/>
+  </g>
+  <!-- Right Silhouette & Pattern Lines -->
+  <g>
+    <path d="M726 154C752 154 786 198 796 292C802 352 818 446 832 526" stroke="#FFFDF9" stroke-width="1.8"/>
+    <path d="M726 154C700 154 676 196 668 282" stroke="#F4CC83" stroke-dasharray="5 5" stroke-width="1.5"/>
+    <circle cx="726" cy="126" r="14" stroke="#F4CC83" stroke-width="1.8"/>
+    <line x1="654" y1="216" x2="808" y2="216" stroke="#C8553D" stroke-dasharray="3 4" stroke-width="1.6"/>
+    <line x1="654" y1="316" x2="808" y2="316" stroke="#F4CC83" stroke-dasharray="3 4" stroke-width="1.6"/>
+    <text x="660" y="566" fill="#F4CC83" font-family="Georgia, serif" font-size="14" letter-spacing="3">ZFASHION · ATELIER</text>
+  </g>
+</svg>
+            <figcaption data-i18n="heroCaption">Практическая школа дизайна, конструирования и цифровых технологий моды</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-strip" aria-label="Ключевые показатели академии">
+      <div class="container stats-grid">
+        <div class="stat-item">
+          <span class="stat-num">20+</span>
+          <span class="stat-label" data-i18n="statYears">лет опыта в fashion-индустрии</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">10 000+</span>
+          <span class="stat-label" data-i18n="statGrads">успешных выпускников</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">25.2K+</span>
+          <span class="stat-label" data-i18n="statFollowers">подписчиков в @zfashion_academy</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">Grafis · Clo3D</span>
+          <span class="stat-label" data-i18n="statCad">современные CAD и 3D-инструменты</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow" data-i18n="programsEyebrow">Образовательные программы</p>
+            <h2 data-i18n="programsTitle">Направления обучения</h2>
+          </div>
+          <div class="filter-bar" role="tablist" aria-label="Фильтр направлений">
+            <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true" data-i18n="filterAll">Все направления</button>
+            <button type="button" class="filter-btn" data-filter="design" role="tab" aria-selected="false" data-i18n="filterDesign">Дизайн</button>
+            <button type="button" class="filter-btn" data-filter="craft" role="tab" aria-selected="false" data-i18n="filterCraft">Крой и технология</button>
+            <button type="button" class="filter-btn" data-filter="digital" role="tab" aria-selected="false" data-i18n="filterDigital">Grafis &amp; Clo3D</button>
+          </div>
+        </div>
+
+        <div class="programs-grid">
+          <article class="program-card" data-category="design">
+            <div class="program-top">
+              <span class="program-index">01</span>
+              <span class="program-tag" data-i18n="tagDesign">Дизайн и стиль</span>
+            </div>
+            <h3 data-i18n="p1Title">Дизайнер одежды</h3>
+            <p data-i18n="p1Desc">Создание концепции коллекции, работа с силуэтом, пропорциями, трендами и материалами. Развитие авторского почерка, включая актуальное прочтение этно-мотивов.</p>
+            <ul class="program-points">
+              <li data-i18n="p1Pt1">Эскизирование и построение мудбордов</li>
+              <li data-i18n="p1Pt2">Подбор тканей, фурнитуры и цветовых карт</li>
+              <li data-i18n="p1Pt3">Формирование мини-коллекции и портфолио</li>
+            </ul>
+            <button type="button" class="btn-link select-course" data-course="Дизайнер одежды" data-i18n="courseCta">Запросить программу и старт →</button>
+          </article>
+
+          <article class="program-card" data-category="craft">
+            <div class="program-top">
+              <span class="program-index">02</span>
+              <span class="program-tag" data-i18n="tagCraft">Конструкция</span>
+            </div>
+            <h3 data-i18n="p2Title">Конструирование одежды</h3>
+            <p data-i18n="p2Desc">Точное построение базовых конструкций и моделирование лекал под разные типы фигур. Понимание баланса изделия, посадки и исправления дефектов на примерках.</p>
+            <ul class="program-points">
+              <li data-i18n="p2Pt1">Снятие мерок и построение базовых основ</li>
+              <li data-i18n="p2Pt2">Моделирование сложных фасонов и узлов</li>
+              <li data-i18n="p2Pt3">Работа с макетом и корректировка посадки</li>
+            </ul>
+            <button type="button" class="btn-link select-course" data-course="Конструирование одежды" data-i18n="courseCta">Запросить программу и старт →</button>
+          </article>
+
+          <article class="program-card" data-category="craft">
+            <div class="program-top">
+              <span class="program-index">03</span>
+              <span class="program-tag" data-i18n="tagTech">Производство</span>
+            </div>
+            <h3 data-i18n="p3Title">Технолог швейного производства</h3>
+            <p data-i18n="p3Desc">Освоение промышленной и индивидуальной технологии обработки изделий: от базовых швов и узлов до качественной сборки готовой одежды и контроля стандартов.</p>
+            <ul class="program-points">
+              <li data-i18n="p3Pt1">Работа на профессиональном швейном оборудовании</li>
+              <li data-i18n="p3Pt2">Последовательность сборки и обработка сложных узлов</li>
+              <li data-i18n="p3Pt3">Подготовка изделий к запуску в цехе или ателье</li>
+            </ul>
+            <button type="button" class="btn-link select-course" data-course="Технолог швейного производства" data-i18n="courseCta">Запросить программу и старт →</button>
+          </article>
+
+          <article class="program-card" data-category="digital">
+            <div class="program-top">
+              <span class="program-index">04</span>
+              <span class="program-tag">CAD / САПР</span>
+            </div>
+            <h3 data-i18n="p4Title">САПР Grafis</h3>
+            <p data-i18n="p4Desc">Цифровое конструирование и параметрическая разработка лекал в профессиональной системе Grafis: быстрая градация размерного ряда и подготовка к раскрою.</p>
+            <ul class="program-points">
+              <li data-i18n="p4Pt1">Построение и модификация лекал в цифровой среде</li>
+              <li data-i18n="p4Pt2">Градация по размерам и ростам без потери посадки</li>
+              <li data-i18n="p4Pt3">Подготовка технической документации для производства</li>
+            </ul>
+            <button type="button" class="btn-link select-course" data-course="САПР Grafis" data-i18n="courseCta">Запросить программу и старт →</button>
+          </article>
+
+          <article class="program-card" data-category="digital">
+            <div class="program-top">
+              <span class="program-index">05</span>
+              <span class="program-tag">3D Fashion</span>
+            </div>
+            <h3 data-i18n="p5Title">3D-моделирование в Clo3D</h3>
+            <p data-i18n="p5Desc">Виртуальный пошив и примерка одежды на 3D-аватарах: настройка свойств ткани, проверка посадки и фотореалистичная визуализация коллекций до отшива образца.</p>
+            <ul class="program-points">
+              <li data-i18n="p5Pt1">Сборка лекал на 3D-аватаре и симуляция тканей</li>
+              <li data-i18n="p5Pt2">Коррекция баланса и посадки по карте натяжения</li>
+              <li data-i18n="p5Pt3">Рендер презентаций для брендов и заказчиков</li>
+            </ul>
+            <button type="button" class="btn-link select-course" data-course="Clo3D" data-i18n="courseCta">Запросить программу и старт →</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="academy">
+      <div class="container split-layout">
+        <div class="split-media">
+          <figure class="editorial-frame">
+            <svg class="editorial-svg" aria-label="Инструменты конструктора одежды" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F8F1E7"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#0F4C43" stroke-opacity="0.24" stroke-width="1.5"/>
+  <g stroke="#234978" stroke-opacity="0.16" stroke-width="1">
+    <path d="M80 60V540M160 60V540M240 60V540M320 60V540M400 60V540M480 60V540M560 60V540M640 60V540M720 60V540"/>
+    <path d="M60 100H740M60 180H740M60 260H740M60 340H740M60 420H740M60 500H740"/>
+  </g>
+  <g transform="translate(108 90)">
+    <path d="M20 40L110 18C128 56 164 82 214 84C202 152 198 230 226 306L182 418H20V40Z" fill="#FFFFFF" stroke="#0F4C43" stroke-width="2.4"/>
+    <path d="M20 40C52 44 74 58 84 82" stroke="#8C1D40" stroke-width="2.2"/>
+    <path d="M110 18L138 168L154 22" stroke="#C8553D" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <path d="M112 240L128 310L112 396L96 310Z" fill="#C9923B" fill-opacity="0.22" stroke="#8C1D40" stroke-width="1.6"/>
+    <line x1="62" y1="130" x2="62" y2="370" stroke="#234978" stroke-width="1.6"/>
+    <path d="M56 142L62 130L68 142M56 358L62 370L68 358" stroke="#234978" stroke-width="1.6"/>
+    <text x="76" y="256" fill="#0F4C43" font-family="sans-serif" font-size="11" font-weight="bold" letter-spacing="2">FRONT · 42–48</text>
+  </g>
+  <g transform="translate(390 118)">
+    <path d="M40 310C12 210 26 98 118 46C188 8 258 46 254 114C250 176 176 206 154 268C136 318 148 378 182 406" stroke="#C9923B" stroke-width="18" stroke-opacity="0.38" stroke-linecap="round"/>
+    <path d="M40 310C12 210 26 98 118 46C188 8 258 46 254 114C250 176 176 206 154 268C136 318 148 378 182 406" stroke="#8C1D40" stroke-width="2" stroke-linecap="round"/>
+    <rect x="112" y="284" width="126" height="86" rx="4" fill="#C8553D"/>
+    <rect x="136" y="308" width="126" height="86" rx="4" fill="#C9923B"/>
+    <rect x="160" y="332" width="126" height="86" rx="4" fill="#0F4C43"/>
+    <text x="176" y="382" fill="#FFFDF9" font-family="Georgia, serif" font-size="13" letter-spacing="2">GRAFIS · CAD</text>
+  </g>
+</svg>
+          </figure>
+        </div>
+        <div class="split-content">
+          <p class="eyebrow" data-i18n="academyEyebrow">Подход к обучению</p>
+          <h2 data-i18n="academyTitle">От первого эскиза и лекала до уверенной профессии в моде</h2>
+          <p class="body-muted" data-i18n="academyDesc">
+            Z Fashion Academy объединяет классическую школу кроя и швейной технологии с современными цифровыми стандартами индустрии. Студенты осваивают навыки на практике, чтобы уверенно запускать свои бренды или работать на современном производстве.
+          </p>
+          <div class="pillars">
+            <div class="pillar">
+              <h3 data-i18n="pil1Title">Практика и разбор работ</h3>
+              <p data-i18n="pil1Desc">Обучение строится вокруг реальных изделий, лекал и примерок под руководством практикующих наставников.</p>
+            </div>
+            <div class="pillar">
+              <h3 data-i18n="pil2Title">Связка ремесла и технологий</h3>
+              <p data-i18n="pil2Desc">Живое конструирование и пошив дополняются цифровыми системами Grafis и Clo3D, востребованными на рынке.</p>
+            </div>
+            <div class="pillar">
+              <h3 data-i18n="pil3Title">Проверенная школа</h3>
+              <p data-i18n="pil3Desc">Более 20 лет опыта в индустрии и свыше 10 000 выпускников, развивающих моду в Кыргызстане и за его пределами.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="founder">
+      <div class="container founder-layout">
+        <div class="founder-copy">
+          <p class="eyebrow" data-i18n="founderEyebrow">Основатель академии</p>
+          <h2 data-i18n="founderName">Замира Молдошева</h2>
+          <p class="founder-role" data-i18n="founderRole">Дизайнер · Стилист · Основатель Z Fashion Academy</p>
+          <p class="body-muted" data-i18n="founderBio1">
+            Известный кыргызстанский дизайнер, стилист и автор масштабных fashion-проектов. Более 20 лет формирует профессиональное сообщество дизайнеров, конструкторов и технологов.
+          </p>
+          <p class="body-muted" data-i18n="founderBio2">
+            Особое внимание в работе уделяется соединению современного кроя с богатой эстетикой национальной культуры и подготовке специалистов, готовых к реальным требованиям брендов и швейных производств.
+          </p>
+          <div class="founder-links">
+            <a class="btn btn-outline" href="https://www.instagram.com/moldoshevazamira/" target="_blank" rel="noopener noreferrer">
+              Instagram: @moldoshevazamira
+            </a>
+            <a class="btn btn-outline" href="https://www.instagram.com/zfashion_academy/" target="_blank" rel="noopener noreferrer">
+              Instagram: @zfashion_academy
+            </a>
+          </div>
+        </div>
+        <div class="founder-media">
+          <figure class="editorial-frame">
+            <svg class="editorial-svg" aria-label="Современный дизайнерский образ" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="runway" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3E0F21"/>
+      <stop offset="0.55" stop-color="#6E1734"/>
+      <stop offset="1" stop-color="#191124"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="290" y1="150" x2="510" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7B86B"/>
+      <stop offset="1" stop-color="#B97B2E"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#runway)"/>
+  <circle cx="400" cy="270" r="210" fill="#F4CC83" fill-opacity="0.14"/>
+  <rect x="24" y="24" width="752" height="552" stroke="#F4CC83" stroke-opacity="0.45"/>
+  <g stroke="#F4CC83" stroke-opacity="0.4" stroke-width="1.2">
+    <ellipse cx="400" cy="524" rx="164" ry="22"/>
+    <ellipse cx="400" cy="524" rx="108" ry="13"/>
+    <line x1="400" y1="68" x2="400" y2="524" stroke-dasharray="4 4"/>
+  </g>
+  <circle cx="400" cy="112" r="24" stroke="#FFFDF9" stroke-width="1.8"/>
+  <path d="M374 148L318 172L284 328L322 336L342 232L326 472H474L458 232L478 336L516 328L482 172L426 148Z" fill="url(#coat)" stroke="#FFFDF9" stroke-width="1.6"/>
+  <path d="M374 148L400 242L356 218L374 148Z" fill="#FFFDF9"/>
+  <path d="M426 148L400 242L444 218L426 148Z" fill="#FFFDF9"/>
+  <rect x="336" y="276" width="128" height="18" fill="#0F4C43" stroke="#F4CC83" stroke-width="1.4"/>
+  <g stroke="#FFFDF9" stroke-width="1.4" stroke-opacity="0.8">
+    <path d="M342 232C374 246 426 246 458 232"/>
+    <path d="M332 344C376 356 424 356 468 344"/>
+    <path d="M328 412C376 422 424 422 472 412"/>
+    <path d="M330 448L344 438L358 448L372 438L386 448L400 438L414 448L428 438L442 448L456 438L470 448" stroke="#0F4C43" stroke-width="2.2"/>
+  </g>
+  <text x="58" y="544" fill="#F4CC83" font-family="Georgia, serif" font-size="14" letter-spacing="3">CLO3D · COUTURE</text>
+  <text x="564" y="544" fill="#FFFDF9" fill-opacity="0.82" font-family="sans-serif" font-size="11" letter-spacing="2">BISHKEK · ATELIER</text>
+</svg>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="faq">
+      <div class="container faq-wrap">
+        <div class="faq-intro">
+          <p class="eyebrow" data-i18n="faqEyebrow">Частые вопросы</p>
+          <h2 data-i18n="faqTitle">Ответы перед началом обучения</h2>
+          <p class="body-muted" data-i18n="faqLead">Актуальное расписание ближайших групп, стоимость и наличие мест менеджер подтверждает напрямую в WhatsApp.</p>
+        </div>
+
+        <div class="accordion" id="faq-list">
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span data-i18n="q1">Можно ли прийти на обучение с нуля, без опыта шитья?</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" hidden>
+              <p data-i18n="a1">Да. В академии есть направления как для начинающих, кто делает первые шаги в дизайне, крое и технологии, так и программы повышения квалификации — например, работа в САПР Grafis и Clo3D.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span data-i18n="q2">Какие программы и инструменты изучаются?</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" hidden>
+              <p data-i18n="a2">Основные направления включают дизайн одежды, конструирование, технологию швейного производства, а также профессиональные цифровые системы САПР Grafis и 3D-моделирование в Clo3D.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span data-i18n="q3">Как узнать стоимость, длительность и дату старта группы?</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" hidden>
+              <p data-i18n="a3">Напишите в официальный WhatsApp академии (+996 700 220 440) через форму ниже — вам отправят актуальный график наборов, длительность выбранного курса и условия оплаты.</p>
+            </div>
+          </div>
+
+          <div class="acc-item">
+            <button type="button" class="acc-trigger" aria-expanded="false">
+              <span data-i18n="q4">Где проходят занятия?</span>
+              <span class="acc-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="acc-panel" hidden>
+              <p data-i18n="a4">Академия работает в Бишкеке. Точный адрес нужной учебной площадки и время приёма администратор подтвердит при записи в WhatsApp или в Direct @zfashion_academy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="enroll">
+      <div class="container enroll-grid">
+        <div class="enroll-info">
+          <p class="eyebrow" data-i18n="enrollEyebrow">Запись и консультация</p>
+          <h2 data-i18n="enrollTitle">Оставьте заявку напрямую в WhatsApp академии</h2>
+          <p class="body-muted" data-i18n="enrollDesc">
+            Выберите интересующее направление и удобный формат. Мы сформируем готовое сообщение и откроем официальный чат Z Fashion Academy, чтобы вы сразу получили актуальный график и стоимость.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-card" href="https://wa.me/996700220440" target="_blank" rel="noopener noreferrer">
+              <span class="contact-kicker">WhatsApp</span>
+              <strong>+996 700 220 440</strong>
+              <span class="contact-note" data-i18n="waNote">Быстрая запись и консультация</span>
+            </a>
+            <a class="contact-card" href="https://www.instagram.com/zfashion_academy/" target="_blank" rel="noopener noreferrer">
+              <span class="contact-kicker">Instagram</span>
+              <strong>@zfashion_academy</strong>
+              <span class="contact-note" data-i18n="igNote">Работы студентов, показы и анонсы</span>
+            </a>
+            <div class="contact-card">
+              <span class="contact-kicker" data-i18n="cityKicker">Город</span>
+              <strong data-i18n="cityValue">Бишкек, Кыргызстан</strong>
+              <span class="contact-note" data-i18n="cityNote">Точный филиал уточняется при записи</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="enroll-form" id="enroll-form">
+          <div class="form-row">
+            <label for="course-select" data-i18n="labelCourse">Направление</label>
+            <select id="course-select" name="course">
+              <option value="Дизайнер одежды" data-i18n="optDesign">Дизайнер одежды</option>
+              <option value="Конструирование одежды" data-i18n="optPattern">Конструирование одежды</option>
+              <option value="Технолог швейного производства" data-i18n="optTech">Технолог швейного производства</option>
+              <option value="САПР Grafis" data-i18n="optGrafis">САПР Grafis</option>
+              <option value="Clo3D" data-i18n="optClo3d">3D-моделирование в Clo3D</option>
+              <option value="Консультация по подбору курса" data-i18n="optConsult">Помочь подобрать курс</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="student-name" data-i18n="labelName">Ваше имя</label>
+            <input id="student-name" name="name" type="text" placeholder="Например, Айгерим" autocomplete="name">
+          </div>
+
+          <div class="form-row">
+            <label for="student-level" data-i18n="labelLevel">Ваш уровень</label>
+            <select id="student-level" name="level">
+              <option value="С нуля" data-i18n="lvlZero">С нуля, без опыта</option>
+              <option value="Есть базовый опыт" data-i18n="lvlBase">Есть базовые навыки</option>
+              <option value="Практикующий специалист" data-i18n="lvlPro">Работаю в индустрии / повышение</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="student-note" data-i18n="labelNote">Вопрос (необязательно)</label>
+            <textarea id="student-note" name="note" rows="3" placeholder="Интересует ближайший старт, график и стоимость"></textarea>
+          </div>
+
+          <div class="message-preview" aria-live="polite">
+            <span class="preview-label" data-i18n="previewLabel">Текст сообщения в WhatsApp:</span>
+            <p id="preview-text"></p>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary" data-i18n="submitWa">Отправить в WhatsApp</button>
+            <button type="button" class="btn btn-outline" id="copy-msg" data-i18n="copyBtn">Скопировать текст</button>
+          </div>
+          <p class="form-feedback" id="form-feedback" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-logo-wrap">
+        <svg class="brand-emblem" viewBox="0 0 240 240" fill="none" role="img" aria-label="Z Fashion Zamira Moldosheva Logo">
+  <circle cx="120" cy="120" r="116" fill="#09090B" stroke="#C9923B" stroke-opacity="0.5" stroke-width="2.5"/>
+  <g transform="translate(120 122)" text-anchor="middle">
+    <text x="-58" y="4" fill="#FFFFFF" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Z</text>
+    <g transform="translate(-40 -17)" fill="#B81D3A">
+      <circle cx="0" cy="-4" r="2.4"/>
+      <circle cx="3.8" cy="-1.2" r="2.4"/>
+      <circle cx="2.3" cy="3.2" r="2.4"/>
+      <circle cx="-2.3" cy="3.2" r="2.4"/>
+      <circle cx="-3.8" cy="-1.2" r="2.4"/>
+      <circle cx="0" cy="0" r="2" fill="#E12D4E"/>
+    </g>
+    <text x="19" y="4" fill="#FFFFFF" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="0.5">FASHION</text>
+    <text x="0" y="21" fill="#D4D0C8" font-family="'Manrope', Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="2.3">ZAMIRA MOLDOSHEVA</text>
+  </g>
+</svg>
+        <div class="footer-brand">
+          <strong>Z<span class="brand-star" aria-hidden="true">✿</span>FASHION</strong>
+          <span data-i18n="footerTag">ZAMIRA MOLDOSHEVA · Академия моды · Бишкек</span>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/zfashion_academy/" target="_blank" rel="noopener noreferrer">@zfashion_academy</a>
+        <a href="https://www.instagram.com/moldoshevazamira/" target="_blank" rel="noopener noreferrer">@moldoshevazamira</a>
+        <a href="https://wa.me/996700220440" target="_blank" rel="noopener noreferrer">+996 700 220 440</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+const translations = {
+  ru: {
+    skip: "Перейти к содержанию",
+    brandSub: "ZAMIRA MOLDOSHEVA · Академия моды",
+    navPrograms: "Направления",
+    navAcademy: "Об академии",
+    navFounder: "Основатель",
+    navFaq: "Вопросы",
+    navEnroll: "Запись",
+    navWhatsapp: "WhatsApp",
+    heroWhatsapp: "Написать в WhatsApp",
+    heroEyebrow: "Бишкек · Кыргызстан · @zfashion_academy",
+    heroTitle: "Академия моды и дизайна <em>Замиры Молдошевой</em>",
+    heroLead: "Профессиональное обучение ключевым профессиям fashion-индустрии: от идеи, конструирования и технологии пошива до цифровых лекал в Grafis и 3D-примерки в Clo3D.",
+    heroCtaPrimary: "Выбрать направление",
+    heroCtaSecondary: "Записаться на консультацию",
+    heroCaption: "Практическая школа дизайна, конструирования и цифровых технологий моды",
+    statYears: "лет опыта в fashion-индустрии",
+    statGrads: "успешных выпускников",
+    statFollowers: "подписчиков в @zfashion_academy",
+    statCad: "современные CAD и 3D-инструменты",
+    programsEyebrow: "Образовательные программы",
+    programsTitle: "Направления обучения",
+    filterAll: "Все направления",
+    filterDesign: "Дизайн",
+    filterCraft: "Крой и технология",
+    filterDigital: "Grafis & Clo3D",
+    tagDesign: "Дизайн и стиль",
+    p1Title: "Дизайнер одежды",
+    p1Desc: "Создание концепции коллекции, работа с силуэтом, пропорциями, трендами и материалами. Развитие авторского почерка, включая актуальное прочтение этно-мотивов.",
+    p1Pt1: "Эскизирование и построение мудбордов",
+    p1Pt2: "Подбор тканей, фурнитуры и цветовых карт",
+    p1Pt3: "Формирование мини-коллекции и портфолио",
+    tagCraft: "Конструкция",
+    p2Title: "Конструирование одежды",
+    p2Desc: "Точное построение базовых конструкций и моделирование лекал под разные типы фигур. Понимание баланса изделия, посадки и исправления дефектов на примерках.",
+    p2Pt1: "Снятие мерок и построение базовых основ",
+    p2Pt2: "Моделирование сложных фасонов и узлов",
+    p2Pt3: "Работа с макетом и корректировка посадки",
+    tagTech: "Производство",
+    p3Title: "Технолог швейного производства",
+    p3Desc: "Освоение промышленной и индивидуальной технологии обработки изделий: от базовых швов и узлов до качественной сборки готовой одежды и контроля стандартов.",
+    p3Pt1: "Работа на профессиональном швейном оборудовании",
+    p3Pt2: "Последовательность сборки и обработка сложных узлов",
+    p3Pt3: "Подготовка изделий к запуску в цехе или ателье",
+    p4Title: "САПР Grafis",
+    p4Desc: "Цифровое конструирование и параметрическая разработка лекал в профессиональной системе Grafis: быстрая градация размерного ряда и подготовка к раскрою.",
+    p4Pt1: "Построение и модификация лекал в цифровой среде",
+    p4Pt2: "Градация по размерам и ростам без потери посадки",
+    p4Pt3: "Подготовка технической документации для производства",
+    p5Title: "3D-моделирование в Clo3D",
+    p5Desc: "Виртуальный пошив и примерка одежды на 3D-аватарах: настройка свойств ткани, проверка посадки и фотореалистичная визуализация коллекций до отшива образца.",
+    p5Pt1: "Сборка лекал на 3D-аватаре и симуляция тканей",
+    p5Pt2: "Коррекция баланса и посадки по карте натяжения",
+    p5Pt3: "Рендер презентаций для брендов и заказчиков",
+    courseCta: "Запросить программу и старт →",
+    academyEyebrow: "Подход к обучению",
+    academyTitle: "От первого эскиза и лекала до уверенной профессии в моде",
+    academyDesc: "Z Fashion Academy объединяет классическую школу кроя и швейной технологии с современными цифровыми стандартами индустрии. Студенты осваивают навыки на практике, чтобы уверенно запускать свои бренды или работать на современном производстве.",
+    pil1Title: "Практика и разбор работ",
+    pil1Desc: "Обучение строится вокруг реальных изделий, лекал и примерок под руководством практикующих наставников.",
+    pil2Title: "Связка ремесла и технологий",
+    pil2Desc: "Живое конструирование и пошив дополняются цифровыми системами Grafis и Clo3D, востребованными на рынке.",
+    pil3Title: "Проверенная школа",
+    pil3Desc: "Более 20 лет опыта в индустрии и свыше 10 000 выпускников, развивающих моду в Кыргызстане и за его пределами.",
+    founderEyebrow: "Основатель академии",
+    founderName: "Замира Молдошева",
+    founderRole: "Дизайнер · Стилист · Основатель Z Fashion Academy",
+    founderBio1: "Известный кыргызстанский дизайнер, стилист и автор масштабных fashion-проектов. Более 20 лет формирует профессиональное сообщество дизайнеров, конструкторов и технологов.",
+    founderBio2: "Особое внимание в работе уделяется соединению современного кроя с богатой эстетикой национальной культуры и подготовке специалистов, готовых к реальным требованиям брендов и швейных производств.",
+    faqEyebrow: "Частые вопросы",
+    faqTitle: "Ответы перед началом обучения",
+    faqLead: "Актуальное расписание ближайших групп, стоимость и наличие мест менеджер подтверждает напрямую в WhatsApp.",
+    q1: "Можно ли прийти на обучение с нуля, без опыта шитья?",
+    a1: "Да. В академии есть направления как для начинающих, кто делает первые шаги в дизайне, крое и технологии, так и программы повышения квалификации — например, работа в САПР Grafis и Clo3D.",
+    q2: "Какие программы и инструменты изучаются?",
+    a2: "Основные направления включают дизайн одежды, конструирование, технологию швейного производства, а также профессиональные цифровые системы САПР Grafis и 3D-моделирование в Clo3D.",
+    q3: "Как узнать стоимость, длительность и дату старта группы?",
+    a3: "Напишите в официальный WhatsApp академии (+996 700 220 440) через форму ниже — вам отправят актуальный график наборов, длительность выбранного курса и условия оплаты.",
+    q4: "Где проходят занятия?",
+    a4: "Академия работает в Бишкеке. Точный адрес нужной учебной площадки и время приёма администратор подтвердит при записи в WhatsApp или в Direct @zfashion_academy.",
+    enrollEyebrow: "Запись и консультация",
+    enrollTitle: "Оставьте заявку напрямую в WhatsApp академии",
+    enrollDesc: "Выберите интересующее направление и удобный формат. Мы сформируем готовое сообщение и откроем официальный чат Z Fashion Academy, чтобы вы сразу получили актуальный график и стоимость.",
+    waNote: "Быстрая запись и консультация",
+    igNote: "Работы студентов, показы и анонсы",
+    cityKicker: "Город",
+    cityValue: "Бишкек, Кыргызстан",
+    cityNote: "Точный филиал уточняется при записи",
+    labelCourse: "Направление",
+    optDesign: "Дизайнер одежды",
+    optPattern: "Конструирование одежды",
+    optTech: "Технолог швейного производства",
+    optGrafis: "САПР Grafis",
+    optClo3d: "3D-моделирование в Clo3D",
+    optConsult: "Помочь подобрать курс",
+    labelName: "Ваше имя",
+    labelLevel: "Ваш уровень",
+    lvlZero: "С нуля, без опыта",
+    lvlBase: "Есть базовые навыки",
+    lvlPro: "Работаю в индустрии / повышение",
+    labelNote: "Вопрос (необязательно)",
+    previewLabel: "Текст сообщения в WhatsApp:",
+    submitWa: "Отправить в WhatsApp",
+    copyBtn: "Скопировать текст",
+    copied: "Текст скопирован — можно вставить в чат.",
+    footerTag: "Академия моды и дизайна Замиры Молдошевой · Бишкек"
+  },
+  kg: {
+    skip: "Мазмунга өтүү",
+    brandSub: "ZAMIRA MOLDOSHEVA · Мода академиясы",
+    navPrograms: "Курстар",
+    navAcademy: "Академия",
+    navFounder: "Негиздөөчү",
+    navFaq: "Суроолор",
+    navEnroll: "Жазылуу",
+    navWhatsapp: "WhatsApp",
+    heroWhatsapp: "WhatsApp аркылуу жазуу",
+    heroEyebrow: "Бишкек · Кыргызстан · @zfashion_academy",
+    heroTitle: "Замира Молдошеванын <em>Z Fashion</em> мода академиясы",
+    heroLead: "Мода индустриясындагы кесиптерге кесипкөй окутуу: дизайн, конструкциялоо жана тигүү технологиясынан баштап Grafis жана Clo3D санарип программаларына чейин.",
+    heroCtaPrimary: "Курсту тандоо",
+    heroCtaSecondary: "Кеңеш алуу",
+    heroCaption: "Дизайн, конструкциялоо жана моданын санарип технологиялары мектеби",
+    statYears: "жылдык тажрыйба",
+    statGrads: "ийгиликтүү бүтүрүүчү",
+    statFollowers: "катталуучу @zfashion_academy",
+    statCad: "заманбап CAD жана 3D-ыкмалар",
+    programsEyebrow: "Окуу программалары",
+    programsTitle: "Окутуу багыттары",
+    filterAll: "Бардык курстар",
+    filterDesign: "Дизайн",
+    filterCraft: "Бычуу жана технология",
+    filterDigital: "Grafis & Clo3D",
+    tagDesign: "Дизайн жана стиль",
+    p1Title: "Кийим дизайнери",
+    p1Desc: "Коллекция концепциясын түзүү, силуэт, пропорция, тренддер жана кездемелер менен иштөө. Автордук стилди калыптандыруу.",
+    p1Pt1: "Эскиз тартуу жана мудборд түзүү",
+    p1Pt2: "Кездеме, фурнитура жана түс тандоо",
+    p1Pt3: "Жеке мини-коллекция жана портфолио",
+    tagCraft: "Конструкциялоо",
+    p2Title: "Кийим конструкциялоо",
+    p2Desc: "Ар кандай дене түзүлүштөрүнө так базалык негиздерди куруу жана лекалолорду моделдөө. Кийимдин отурушун жөнгө салуу.",
+    p2Pt1: "Өлчөм алуу жана базалык негиз куруу",
+    p2Pt2: "Татаал фасондорду моделдөө",
+    p2Pt3: "Макет менен иштөө жана оңдоо",
+    tagTech: "Өндүрүш",
+    p3Title: "Тигүү өндүрүшүнүн технологу",
+    p3Desc: "Кийимди тигүүнүн өнөр жайлык жана жеке технологиясы: жөнөкөй тигиштен баштап даяр буюмду сапаттуу чогултууга чейин.",
+    p3Pt1: "Кесипкөй тигүү жабдууларында иштөө",
+    p3Pt2: "Татаал түйүндөрдү иштетүү ыкмалары",
+    p3Pt3: "Цехке же ательеге өндүрүшкө даярдоо",
+    p4Title: "САПР Grafis",
+    p4Desc: "Grafis кесипкөй системасында санариптик конструкциялоо: лекалолорду түзүү, өлчөмдөр боюнча градациялоо жана бычууга даярдоо.",
+    p4Pt1: "Санарип чөйрөдө лекало куруу",
+    p4Pt2: "Өлчөмдөр жана бой боюнча градация",
+    p4Pt3: "Өндүрүш үчүн техникалык документтер",
+    p5Title: "Clo3D программасында 3D-моделдөө",
+    p5Desc: "3D-аватарда виртуалдык тигүү жана ченөө: кездеменин касиеттерин коюу, отурушун текшерүү жана коллекцияны визуалдаштыруу.",
+    p5Pt1: "3D-аватарда лекало чогултуу",
+    p5Pt2: "Тартылуу картасы аркылуу отурушун текшерүү",
+    p5Pt3: "Бренддер үчүн презентация рендери",
+    courseCta: "Программаны суроо →",
+    academyEyebrow: "Окутуу ыкмасы",
+    academyTitle: "Алгачкы эскизден мода индустриясындагы ишенимдүү кесипке чейин",
+    academyDesc: "Z Fashion Academy классикалык бычуу-тигүү мектебин заманбап санарип стандарттар менен айкалыштырат.",
+    pil1Title: "Практикалык сабактар",
+    pil1Desc: "Окуу реалдуу буюмдар, лекалолор жана тажрыйбалуу устаттардын жетекчилиги астында өтөт.",
+    pil2Title: "Кол өнөр жана технология",
+    pil2Desc: "Тигүү чеберчилиги эмгек рыногунда суралган Grafis жана Clo3D системалары менен толукталат.",
+    pil3Title: "20 жылдык тажрыйба",
+    pil3Desc: "Кыргызстанда жана чет өлкөлөрдө иштеген 10 000ден ашык бүтүрүүчү.",
+    founderEyebrow: "Академиянын негиздөөчүсү",
+    founderName: "Замира Молдошева",
+    founderRole: "Дизайнер · Стилист · Z Fashion Academy негиздөөчүсү",
+    founderBio1: "Белгилүү кыргызстандык дизайнер, стилист жана ири мода долбоорлорунун автору. 20 жылдан ашык убакыттан бери кесипкөй дизайнерлерди жана конструкторлорду даярдап келет.",
+    founderBio2: "Заманбап бычымды улуттук маданияттын эстетикасы менен айкалыштырууга жана өндүрүшкө даяр адистерди тарбиялоого өзгөчө көңүл бурулат.",
+    faqEyebrow: "Көп берилүүчү суроолор",
+    faqTitle: "Окууну баштоодон мурунку жооптор",
+    faqLead: "Жакынкы топтордун жадыбалын жана баасын менеджер WhatsApp аркылуу тактайт.",
+    q1: "Тигүү тажрыйбасы жок, нөлдөн баштап окууга болобу?",
+    a1: "Ооба. Жаңы баштагандар үчүн да, тажрыйбалуу адистер үчүн Grafis жана Clo3D боюнча курстар да бар.",
+    q2: "Кандай программалар окутулат?",
+    a2: "Кийим дизайны, конструкциялоо, тигүү технологиясы, ошондой эле Grafis жана Clo3D санарип программалары.",
+    q3: "Курстун баасын жана башталуу күнүн кантип билсе болот?",
+    a3: "Төмөндөгү форма аркылуу расмий WhatsApp номерине (+996 700 220 440) жазыңыз.",
+    q4: "Сабактар кайсы жерде өтөт?",
+    a4: "Академия Бишкекте иштейт. Так дарек жазылуу учурунда WhatsApp же @zfashion_academy Direct аркылуу берилет.",
+    enrollEyebrow: "Жазылуу жана кеңеш",
+    enrollTitle: "Академиянын WhatsApp чатына түз өтүнмө жөнөтүңүз",
+    enrollDesc: "Керектүү багытты тандаңыз — даяр билдирүү түзүлүп, расмий WhatsApp чаты ачылат.",
+    waNote: "Тез жазылуу жана кеңеш",
+    igNote: "Студенттердин эмгектери жана жаңылыктар",
+    cityKicker: "Шаар",
+    cityValue: "Бишкек, Кыргызстан",
+    cityNote: "Так дарек жазылууда такталат",
+    labelCourse: "Багыт",
+    optDesign: "Кийим дизайнери",
+    optPattern: "Кийим конструкциялоо",
+    optTech: "Тигүү өндүрүшүнүн технологу",
+    optGrafis: "САПР Grafis",
+    optClo3d: "Clo3D 3D-моделдөө",
+    optConsult: "Курс тандоого жардам берүү",
+    labelName: "Атыңыз",
+    labelLevel: "Деңгээлиңиз",
+    lvlZero: "Нөлдөн баштап",
+    lvlBase: "Базалык тажрыйба бар",
+    lvlPro: "Адис / квалификацияны жогорулатуу",
+    labelNote: "Сурооңуз (милдеттүү эмес)",
+    previewLabel: "WhatsApp билдирүүсүнүн тексти:",
+    submitWa: "WhatsApp аркылуу жөнөтүү",
+    copyBtn: "Текстти көчүрүү",
+    copied: "Текст көчүрүлдү.",
+    footerTag: "Замира Молдошеванын мода жана дизайн академиясы · Бишкек"
+  }
+};
+
+let currentLang = "ru";
+
+const langButtons = document.querySelectorAll(".lang-btn");
+const menuToggle = document.querySelector(".menu-toggle");
+const mobileNav = document.getElementById("mobile-nav");
+const filterButtons = document.querySelectorAll(".filter-btn");
+const programCards = document.querySelectorAll(".program-card");
+const selectCourseButtons = document.querySelectorAll(".select-course");
+const accTriggers = document.querySelectorAll(".acc-trigger");
+
+const enrollForm = document.getElementById("enroll-form");
+const courseSelect = document.getElementById("course-select");
+const studentName = document.getElementById("student-name");
+const studentLevel = document.getElementById("student-level");
+const studentNote = document.getElementById("student-note");
+const previewText = document.getElementById("preview-text");
+const copyBtn = document.getElementById("copy-msg");
+const feedback = document.getElementById("form-feedback");
+
+function applyLanguage(lang) {
+  currentLang = lang;
+  document.documentElement.lang = lang === "kg" ? "ky" : "ru";
+  const dict = translations[lang];
+
+  document.querySelectorAll("[data-i18n]").forEach((el) => {
+    const key = el.getAttribute("data-i18n");
+    if (!dict[key]) return;
+    if (key === "heroTitle") {
+      el.innerHTML = dict[key];
+    } else {
+      el.textContent = dict[key];
+    }
+  });
+
+  langButtons.forEach((btn) => {
+    const active = btn.dataset.lang === lang;
+    btn.classList.toggle("is-active", active);
+    btn.setAttribute("aria-pressed", String(active));
+  });
+
+  updatePreview();
+}
+
+function buildWhatsappMessage() {
+  const course = courseSelect.selectedOptions[0]?.textContent || courseSelect.value;
+  const name = studentName.value.trim();
+  const level = studentLevel.selectedOptions[0]?.textContent || studentLevel.value;
+  const note = studentNote.value.trim();
+
+  if (currentLang === "kg") {
+    const parts = [
+      `Саламатсызбы! Z Fashion Academy боюнча маалымат алгым келет.`,
+      `Багыт: ${course}.`,
+      `Деңгээл: ${level}.`
+    ];
+    if (name) parts.push(`Атым: ${name}.`);
+    if (note) parts.push(`Суроо: ${note}`);
+    else parts.push(`Жакынкы топтун жадыбалын жана баасын айтып бересизби?`);
+    return parts.join(" ");
+  }
+
+  const parts = [
+    `Здравствуйте! Хочу узнать о поступлении в Z Fashion Academy.`,
+    `Направление: ${course}.`,
+    `Уровень: ${level}.`
+  ];
+  if (name) parts.push(`Имя: ${name}.`);
+  if (note) parts.push(`Вопрос: ${note}`);
+  else parts.push(`Подскажите, пожалуйста, ближайший старт группы, график и стоимость.`);
+  return parts.join(" ");
+}
+
+function updatePreview() {
+  previewText.textContent = buildWhatsappMessage();
+}
+
+langButtons.forEach((btn) => {
+  btn.addEventListener("click", () => applyLanguage(btn.dataset.lang));
+});
+
+menuToggle?.addEventListener("click", () => {
+  const expanded = menuToggle.getAttribute("aria-expanded") === "true";
+  menuToggle.setAttribute("aria-expanded", String(!expanded));
+  mobileNav.hidden = expanded;
+});
+
+mobileNav?.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    menuToggle.setAttribute("aria-expanded", "false");
+    mobileNav.hidden = true;
+  });
+});
+
+filterButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const filter = btn.dataset.filter;
+    filterButtons.forEach((b) => {
+      const active = b === btn;
+      b.classList.toggle("is-active", active);
+      b.setAttribute("aria-selected", String(active));
+    });
+
+    programCards.forEach((card) => {
+      const show = filter === "all" || card.dataset.category === filter;
+      card.classList.toggle("is-hidden", !show);
+    });
+  });
+});
+
+selectCourseButtons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    courseSelect.value = btn.dataset.course;
+    updatePreview();
+    document.getElementById("enroll").scrollIntoView({ behavior: "smooth" });
+    studentName.focus({ preventScroll: true });
+  });
+});
+
+accTriggers.forEach((trigger) => {
+  trigger.addEventListener("click", () => {
+    const expanded = trigger.getAttribute("aria-expanded") === "true";
+    const panel = trigger.nextElementSibling;
+    trigger.setAttribute("aria-expanded", String(!expanded));
+    panel.hidden = expanded;
+  });
+});
+
+[courseSelect, studentName, studentLevel, studentNote].forEach((input) => {
+  input.addEventListener("input", updatePreview);
+  input.addEventListener("change", updatePreview);
+});
+
+enrollForm?.addEventListener("submit", (e) => {
+  e.preventDefault();
+  const text = encodeURIComponent(buildWhatsappMessage());
+  window.open(`https://wa.me/996700220440?text=${text}`, "_blank", "noopener,noreferrer");
+});
+
+copyBtn?.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(buildWhatsappMessage());
+    feedback.textContent = translations[currentLang].copied;
+  } catch {
+    feedback.textContent = previewText.textContent;
+  }
+});
+
+updatePreview();
+
+  </script>
+</body>
+</html>

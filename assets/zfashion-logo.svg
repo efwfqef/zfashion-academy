@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none" role="img" aria-label="Z Fashion Zamira Moldosheva Logo">
+  <circle cx="120" cy="120" r="116" fill="#09090B" stroke="#C9923B" stroke-opacity="0.5" stroke-width="2.5"/>
+  <g transform="translate(120 122)" text-anchor="middle">
+    <text x="-58" y="4" fill="#FFFFFF" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="30" font-weight="700">Z</text>
+    <g transform="translate(-40 -17)" fill="#B81D3A">
+      <circle cx="0" cy="-4" r="2.4"/>
+      <circle cx="3.8" cy="-1.2" r="2.4"/>
+      <circle cx="2.3" cy="3.2" r="2.4"/>
+      <circle cx="-2.3" cy="3.2" r="2.4"/>
+      <circle cx="-3.8" cy="-1.2" r="2.4"/>
+      <circle cx="0" cy="0" r="2" fill="#E12D4E"/>
+    </g>
+    <text x="19" y="4" fill="#FFFFFF" font-family="'Cormorant Garamond', Georgia, 'Times New Roman', serif" font-size="28" font-weight="700" letter-spacing="0.5">FASHION</text>
+    <text x="0" y="21" fill="#D4D0C8" font-family="'Manrope', Arial, sans-serif" font-size="8.2" font-weight="600" letter-spacing="2.3">ZAMIRA MOLDOSHEVA</text>
+  </g>
+</svg>

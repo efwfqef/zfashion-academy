@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 660" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="660" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0F4C43"/>
+      <stop offset="0.55" stop-color="#175D52"/>
+      <stop offset="1" stop-color="#0A352F"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="390" y1="140" x2="580" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFDF9"/>
+      <stop offset="1" stop-color="#F1E4CF"/>
+    </linearGradient>
+    <linearGradient id="crimson" x1="400" y1="160" x2="580" y2="480" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#B1254E"/>
+      <stop offset="1" stop-color="#761433"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="660" fill="url(#bg)"/>
+  <circle cx="770" cy="140" r="190" fill="#C9923B" fill-opacity="0.16"/>
+  <circle cx="170" cy="540" r="210" fill="#8C1D40" fill-opacity="0.22"/>
+  <rect x="28" y="28" width="904" height="604" stroke="#F4CC83" stroke-opacity="0.35" stroke-width="1.2"/>
+  <g stroke="#F4CC83" stroke-opacity="0.16" stroke-width="1">
+    <line x1="120" y1="60" x2="120" y2="600"/>
+    <line x1="240" y1="60" x2="240" y2="600"/>
+    <line x1="720" y1="60" x2="720" y2="600"/>
+    <line x1="840" y1="60" x2="840" y2="600"/>
+    <line x1="60" y1="180" x2="900" y2="180"/>
+    <line x1="60" y1="330" x2="900" y2="330"/>
+    <line x1="60" y1="480" x2="900" y2="480"/>
+  </g>
+  <!-- Moodboards & Color Swatches -->
+  <g>
+    <rect x="88" y="106" width="144" height="184" rx="4" fill="#FFFDF9" stroke="#F4CC83" stroke-width="1.5"/>
+    <rect x="104" y="124" width="112" height="114" fill="#F5E5CF"/>
+    <path d="M160 140C173 166 184 198 188 228M160 140C147 166 136 198 132 228M146 170H174" stroke="#8C1D40" stroke-width="1.8"/>
+    <rect x="104" y="250" width="32" height="20" fill="#8C1D40"/>
+    <rect x="142" y="250" width="32" height="20" fill="#0F4C43"/>
+    <rect x="180" y="250" width="36" height="20" fill="#C9923B"/>
+
+    <rect x="146" y="330" width="152" height="194" rx="4" fill="#8C1D40" stroke="#F4CC83" stroke-opacity="0.7" stroke-width="1.4"/>
+    <path d="M182 390C206 358 242 358 264 390L250 488H196L182 390Z" stroke="#F4CC83" stroke-width="2"/>
+    <circle cx="223" cy="364" r="11" stroke="#FFFDF9" stroke-width="1.4"/>
+  </g>
+  <!-- Center Dress Form with Rich Crimson & Gold Silk Drape -->
+  <g>
+    <line x1="480" y1="535" x2="480" y2="612" stroke="#F4CC83" stroke-width="3.5"/>
+    <ellipse cx="480" cy="614" rx="58" ry="8" fill="#061D19" fill-opacity="0.5"/>
+    <rect x="466" y="108" width="28" height="32" rx="4" fill="#F4CC83" stroke="#16141A" stroke-width="1.4"/>
+    <circle cx="480" cy="94" r="12" fill="#C8553D" stroke="#F4CC83" stroke-width="1.6"/>
+    <path d="M466 138C430 146 392 162 384 198C378 228 408 278 416 322C422 352 404 422 396 528H564C556 422 538 352 544 322C552 278 582 228 576 198C568 162 530 146 494 138Z" fill="url(#silk)" stroke="#16141A" stroke-width="1.6"/>
+    <line x1="480" y1="138" x2="480" y2="528" stroke="#8C1D40" stroke-opacity="0.28" stroke-dasharray="4 4"/>
+    <path d="M416 320C445 332 515 332 544 320" stroke="#C9923B" stroke-width="2.2"/>
+    <path d="M548 158C512 204 468 258 404 316L412 370C480 326 538 272 574 206Z" fill="url(#crimson)" stroke="#F4CC83" stroke-width="1.4"/>
+    <path d="M404 316C456 364 504 432 528 532H568C554 428 532 356 492 296" fill="#C9923B" fill-opacity="0.72"/>
+    <circle cx="546" cy="176" r="4" fill="#F4CC83"/>
+    <circle cx="516" cy="214" r="4" fill="#F4CC83"/>
+    <circle cx="432" cy="306" r="4" fill="#F4CC83"/>
+  </g>
+  <!-- Right Silhouette & Pattern Lines -->
+  <g>
+    <path d="M726 154C752 154 786 198 796 292C802 352 818 446 832 526" stroke="#FFFDF9" stroke-width="1.8"/>
+    <path d="M726 154C700 154 676 196 668 282" stroke="#F4CC83" stroke-dasharray="5 5" stroke-width="1.5"/>
+    <circle cx="726" cy="126" r="14" stroke="#F4CC83" stroke-width="1.8"/>
+    <line x1="654" y1="216" x2="808" y2="216" stroke="#C8553D" stroke-dasharray="3 4" stroke-width="1.6"/>
+    <line x1="654" y1="316" x2="808" y2="316" stroke="#F4CC83" stroke-dasharray="3 4" stroke-width="1.6"/>
+    <text x="660" y="566" fill="#F4CC83" font-family="Georgia, serif" font-size="14" letter-spacing="3">ZFASHION · ATELIER</text>
+  </g>
+</svg>
